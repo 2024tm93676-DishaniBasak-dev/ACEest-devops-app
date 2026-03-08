@@ -49,7 +49,7 @@ Example response:
 
 
 {
-"members": ["John", "Alice", "David"]
+"members": ["Akansha", "Ramya", "John", "Bikash", "Rama"]
 }
 
 
@@ -136,17 +136,19 @@ http://localhost:5001
 
 ## CI/CD Pipeline
 
-The project uses Jenkins to automate the following tasks:
+The project implements an automated CI/CD workflow using **GitHub Actions and Jenkins**.
 
-1. Pull code from GitHub repository
-2. Install dependencies
-3. Run automated tests using Pytest
-4. Build Docker image
+### Pipeline Steps
 
-Pipeline Flow:
+1. Developer pushes code to GitHub.
+2. GitHub Actions automatically triggers the CI pipeline.
+3. The pipeline installs dependencies and runs **Pytest** to validate the application.
+4. A **Docker image** is built to containerize the application.
+5. Jenkins pulls the latest code from GitHub and performs the build verification.
 
+### Pipeline Flow
 
-GitHub → Jenkins → Pytest → Docker Build
+Developer → GitHub → GitHub Actions → Run Pytest Tests → Build Docker Image → Jenkins Build
 
 
 ---
