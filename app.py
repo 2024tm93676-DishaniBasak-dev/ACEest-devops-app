@@ -9,7 +9,7 @@ def home():
 @app.route("/members")
 def members():
     return jsonify({
-        "members": ["John", "Alice", "David"]
+        "members": ["Akansha", "Ramya", "John", "Bikash", "Rama"]
     })
 
 @app.route("/classes")
